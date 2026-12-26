@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eemd-python"
+version = "1.0.1"
+description = "EMD, EEMD and CEEMD in Python. For academic use."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Academic-Use-Only"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Albert C. Yang" }]
+keywords = ["empirical mode decomposition", "EMD", "EEMD", "CEEMD", "nonlinear time series", "non-stationary signals"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.22", "numba>=0.57"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://precisionpsychiatry.org/tools/"
+Repository = "https://github.com/accyang/eemd-python"
+
+[tool.setuptools]
+packages = ["eemd"]
+
+[tool.setuptools.package-data]
+eemd = ["data/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

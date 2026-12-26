@@ -1,0 +1,17 @@
+# Release files are attached to GitHub releases, not committed
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+.venv/
+venv/
+
+# Operating system
+.DS_Store
+._*
+Thumbs.db
+desktop.ini

@@ -1,0 +1,106 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the papers that
+  define the method (listed under references and in README.md).
+title: "EEMD for Python"
+abstract: >-
+  Empirical mode decomposition (EMD), ensemble EMD (EEMD) and complementary
+  ensemble EMD (CEEMD) for nonlinear and non-stationary signals, in Python.
+  For educational and academic purposes only.
+type: software
+version: 1.0.1
+date-released: "2026-12-26"
+license-url: "https://github.com/accyang/eemd-python/blob/main/LICENSE.txt"
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/eemd-python"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - empirical mode decomposition
+  - EMD
+  - EEMD
+  - CEEMD
+  - nonlinear time series
+  - non-stationary signals
+references:
+  - type: article
+    title: "On the computational complexity of the empirical mode decomposition algorithm"
+    authors:
+      - family-names: Wang
+        given-names: Y.-H.
+      - family-names: Yeh
+        given-names: C.-H.
+      - family-names: Young
+        given-names: H.-W. V.
+      - family-names: Hu
+        given-names: K.
+      - family-names: Lo
+        given-names: M.-T.
+    journal: "Physica A: Statistical Mechanics and its Applications"
+    year: 2014
+    volume: 400
+    start: 159
+    end: 167
+    doi: 10.1016/j.physa.2014.01.020
+  - type: article
+    title: "The empirical mode decomposition and the Hilbert spectrum for nonlinear and non-stationary time series analysis"
+    authors:
+      - family-names: Huang
+        given-names: N. E.
+      - family-names: Shen
+        given-names: Z.
+      - family-names: Long
+        given-names: S. R.
+      - family-names: Wu
+        given-names: M. C.
+      - family-names: Shih
+        given-names: H. H.
+      - family-names: Zheng
+        given-names: Q.
+      - family-names: Yen
+        given-names: N.-C.
+      - family-names: Tung
+        given-names: C. C.
+      - family-names: Liu
+        given-names: H. H.
+    journal: "Proceedings of the Royal Society of London. Series A: Mathematical, Physical and Engineering Sciences"
+    year: 1998
+    volume: 454
+    issue: 1971
+    start: 903
+    end: 995
+    doi: 10.1098/rspa.1998.0193
+  - type: article
+    title: "Ensemble empirical mode decomposition: a noise-assisted data analysis method"
+    authors:
+      - family-names: Wu
+        given-names: Z.
+      - family-names: Huang
+        given-names: N. E.
+    journal: "Advances in Adaptive Data Analysis"
+    year: 2009
+    volume: 1
+    issue: 1
+    start: 1
+    end: 41
+    doi: 10.1142/S1793536909000047
+  - type: article
+    title: "Complementary ensemble empirical mode decomposition: a novel noise enhanced data analysis method"
+    authors:
+      - family-names: Yeh
+        given-names: J.-R.
+      - family-names: Shieh
+        given-names: J.-S.
+      - family-names: Huang
+        given-names: N. E.
+    journal: "Advances in Adaptive Data Analysis"
+    year: 2010
+    volume: 2
+    issue: 2
+    start: 135
+    end: 156
+    doi: 10.1142/S1793536910000422

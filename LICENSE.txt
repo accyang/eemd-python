@@ -1,0 +1,22 @@
+TERMS OF USE
+
+For educational and academic purposes only.
+
+Original fast EMD/EEMD/CEEMD code for MATLAB:
+  Author: Yung-Hung Wang, 2013. Copyright remains with its owner.
+  Distributed "For Educational and Academic Purposes Only".
+
+Python version (this package):
+  Author: Albert C. Yang, Laboratory of Precision Psychiatry, 2026.
+  Copyright (C) 2026 National Yang Ming Chiao Tung University and
+  Taipei Veterans General Hospital.
+  Distributed on the same terms as the original: for educational and academic
+  purposes only. No open-source licence is granted. For any other use, please
+  contact the copyright holders.
+
+Keep this notice with any copy, and cite the paper named in README.md in work that
+uses the software.
+
+The software is provided "as is", without warranty of any kind. The authors and the
+copyright holders are not liable for any claim or damage arising from its use. It is
+not a medical device and is not intended for diagnosis or treatment.
