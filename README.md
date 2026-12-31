@@ -6,6 +6,7 @@
 | Released | 26 December 2026 |
 | From | Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital — <https://precisionpsychiatry.org/> |
 | Source | <https://github.com/accyang/eemd-python> |
+| Web page | <https://precisionpsychiatry.org/tools/eemd-python/> |
 | Licence | For educational and academic purposes only ([LICENSE.txt](LICENSE.txt)) |
 | Cite as | See [How to cite](#how-to-cite) |
 
